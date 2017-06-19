@@ -4,3 +4,5 @@
 4. Why am I seeing a blank calender?
 5. Why can I not connect to Facebook?
 6. Why can't I get friend's timetable?
+7. Why am I having some missing classes?
+8. Why are some of my classes shown in wrong times?
